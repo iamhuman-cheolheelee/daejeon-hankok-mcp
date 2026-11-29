@@ -34,4 +34,4 @@ curl -s https://daejeon.ferrorium.com/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
 
-The response lists 11 read-only tools. Try asking: "Find a quiet cafe near Dunsan-dong in Daejeon" or "Who are the top-rated perm stylists in Daejeon?"
+The response lists 12 read-only tools. Try asking: "Find a quiet cafe near Dunsan-dong in Daejeon", "Who are the top-rated perm stylists in Daejeon?" or "성수동 카페 중에 네이버 예약 되는 곳".
